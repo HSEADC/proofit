@@ -1,25 +1,46 @@
-import { fileURLToPath } from 'node:url';
-import path from 'node:path';
-import { defineConfig } from 'vite';
+import { fileURLToPath } from 'node:url'
+import path from 'node:path'
+import { defineConfig } from 'vite'
 
-const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const root = path.resolve(__dirname, 'src');
-const outDir = path.resolve(__dirname, 'docs');
+const __dirname = path.dirname(fileURLToPath(import.meta.url))
+const root = path.resolve(__dirname, 'src')
+const outDir = path.resolve(__dirname, 'docs')
 
 const pages = {
   main: {
     file: 'index.html',
-    chunks: ['/javascripts/index.js', '/javascripts/allStyles.js']
+    chunks: [
+      '/javascripts/index.js',
+      '/javascripts/allStyles.js',
+      '/javascripts/allStyles.js',
+      '/javascripts/menu.js'
+    ]
   },
 
   about: {
-    file: 'pages/about.html'
+    file: 'pages/about.html',
+    chunks: [
+      '/javascripts/allStyles.js',
+      '/javascripts/about.js',
+      '/javascripts/allStyles.js',
+      '/javascripts/menu.js'
+    ]
   },
 
   cases: {
-    file: 'pages/cases.html'
+    file: 'pages/cases.html',
+    chunks: ['/javascripts/allStyles.js']
   },
-
+  conversionParadox: {
+    file: 'pages/cases/conversion__paradox.html',
+    chunks: [
+      '/javascripts/allStyles.js',
+      '/javascripts/about.js',
+      '/javascripts/allStyles.js',
+      '/javascripts/article-progress.js',
+      '/javascripts/menu.js'
+    ]
+  },
   dictionary: {
     file: 'pages/dictionary.html'
   },
@@ -30,10 +51,6 @@ const pages = {
 
   vanishingUsers: {
     file: 'pages/cases/vanishing__users.html'
-  },
-
-  conversionParadox: {
-    file: 'pages/cases/conversion__paradox.html'
   },
 
   dictionaryTest1: {
@@ -51,11 +68,11 @@ const pages = {
   podcast2: {
     file: 'pages/podcasts/podcast__2.html'
   }
-};
+}
 
 const chunksByFile = Object.fromEntries(
   Object.values(pages).map(({ file, chunks }) => [file, chunks])
-);
+)
 
 function pageChunksPlugin() {
   return {
@@ -66,9 +83,9 @@ function pageChunksPlugin() {
         const relFile = path
           .relative(root, ctx.filename)
           .split(path.sep)
-          .join('/');
-        const chunks = chunksByFile[relFile];
-        if (!chunks) return html;
+          .join('/')
+        const chunks = chunksByFile[relFile]
+        if (!chunks) return html
 
         return {
           html,
@@ -77,15 +94,15 @@ function pageChunksPlugin() {
             attrs: { type: 'module', src },
             injectTo: 'body'
           }))
-        };
+        }
       }
     }
-  };
+  }
 }
 
-export default defineConfig(({ command, isPreview }) => ({
+export default defineConfig(({ command }) => ({
   root,
-  base: command === 'build' || isPreview ? '/does-it-work/' : '/',
+  base: command === 'build' ? '' : '',
   plugins: [pageChunksPlugin()],
   build: {
     outDir,
@@ -102,4 +119,4 @@ export default defineConfig(({ command, isPreview }) => ({
   server: {
     open: true
   }
-}));
+}))
