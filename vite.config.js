@@ -17,6 +17,10 @@ const pages = {
     ]
   },
 
+  styleguide: {
+    file: 'pages/styleguide.html'
+  },
+
   about: {
     file: 'pages/about.html',
     chunks: [
