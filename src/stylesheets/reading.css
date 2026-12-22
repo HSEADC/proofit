@@ -45,6 +45,13 @@ body.case-page:not(.menu-open) .site-menu { color: #716f22; }
 .case-page .hero h1 { font-size: 51rem; line-height: .98; }
 .case-page .hero { padding-bottom: 33rem; }
 .charge .hero h1 { letter-spacing: -.038em; }
+
+@media (min-width: 1260px) {
+  .sravni .hero h1 span { padding-right: .23em; }
+  .charge .hero h1 { margin-right: 0; }
+  .definition .hero h1 { margin-right: -2rem; }
+}
+
 .contents { position: sticky; top: 36rem; }
 .story section, #related, .definition .term { scroll-margin-top: 36rem; }
 .story section + section { margin-top: 80rem; }

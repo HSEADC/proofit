@@ -1,5 +1,12 @@
 .finance { --hero-lines: url('../images/hero-finance.svg'); }
 .finance .hero h1 { letter-spacing: -.038em; }
+@media (min-width: 1260px) {
+  .finance .hero h1 {
+    letter-spacing: -.042em;
+    margin-right: 1rem;
+    margin-bottom: 2rem;
+  }
+}
 .finance .story a:not(.highlight):hover { text-decoration: underline; }
 .finance .story section + section { margin-top: 90rem; }
 .finance .story .lead { line-height: 1.21; }

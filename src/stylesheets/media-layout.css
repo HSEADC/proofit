@@ -227,6 +227,13 @@ body:not(.index) .site-menu {
   letter-spacing: normal;
 }
 
+@media (min-width: 1260px) {
+  .index .hero h1 { letter-spacing: -.007em; }
+  .project .hero h1 { letter-spacing: -.004em; }
+  .dictionary .hero h1,
+  .podcasts .hero h1 { margin-right: -2rem; }
+}
+
 .intro,
 .catalog,
 .slider {
