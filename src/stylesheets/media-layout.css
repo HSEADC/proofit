@@ -6,6 +6,13 @@ html {
   font-size: clamp(0.875px, 1vw / 14.4, 1.25px);
 }
 
+@media (prefers-reduced-motion: no-preference) {
+  html:has(nav.filters a[href^="#"]),
+  nav.filters {
+    scroll-behavior: smooth;
+  }
+}
+
 :root {
   --yellow: #fffe5d;
   --black: #222222;
@@ -145,7 +152,6 @@ svg {
 }
 
 .site-menu,
-.footer nav,
 .arrow-link,
 .catalog__more,
 .catalog__search a {
@@ -699,13 +705,12 @@ body:not(.index) .site-menu {
   padding-block: 56rem 19rem;
   background-color: var(--black);
   color: #eee;
-  font-size: 14rem;
+  font: 500 14px/1.25 Arimo, Arial, sans-serif;
 }
 
 .footer__intro p {
   max-width: 320rem;
   margin-bottom: 26rem;
-  font-size: 18rem;
   line-height: 22rem;
 }
 
@@ -724,6 +729,7 @@ body:not(.index) .site-menu {
 }
 
 .footer a {
+  font-family: inherit;
   color: #aaa;
 }
 
