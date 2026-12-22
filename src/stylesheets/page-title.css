@@ -1,0 +1,12 @@
+@import 'fonts.css';
+
+:root {
+  --heading: 'Inter Tight', Arial, sans-serif;
+}
+
+h1 {
+  font-family: var(--heading);
+  font-weight: 500;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}

@@ -1,1 +1,0 @@
-import"./media-CIGtuM_4.js";import"./media-Dyz6kJ0X.js";const i=document.querySelectorAll(".filters a");function e(){const a=location.hash||"#media";i.forEach(t=>{t.hash===a?t.setAttribute("aria-current","location"):t.removeAttribute("aria-current")})}window.addEventListener("hashchange",e);e();

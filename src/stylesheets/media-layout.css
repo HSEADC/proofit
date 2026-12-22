@@ -12,7 +12,6 @@ html {
   --grey: #e8e8e8;
   --edge: max(80rem, (100% - 1280rem) / 2);
   --gap: 36rem;
-  --heading: 'Inter Tight', Arial, sans-serif;
 }
 
 body {
@@ -215,7 +214,8 @@ body:not(.index) .site-menu {
 
 .hero h1 {
   margin-right: -3rem;
-  font: 500 90rem/0.978 var(--heading);
+  font-size: 90rem;
+  line-height: 0.978;
   text-align: right;
 }
 
