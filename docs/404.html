@@ -8,16 +8,17 @@
     <script>
       if (location.protocol !== 'file:' && location.pathname !== '/404.html') {
         const base = document.createElement('base')
-        base.href = location.pathname.startsWith('/does-it-work/') ? '/does-it-work/' : '/'
+        const project = location.pathname.match(/^\/[^/]+\//)
+        base.href = location.hostname.endsWith('.github.io') && project ? project[0] : '/'
         document.head.append(base)
       }
     </script>
     <link rel="icon" href="./assets/icon-BdyAYoLm.ico" type="image/x-icon" />
     <link rel="icon" href="./assets/icon-DaB3339m.png" type="image/png" />
-    <script type="module" crossorigin src="./assets/notFound-DRtjcdHU.js"></script>
-    <link rel="modulepreload" crossorigin href="./assets/media-CCEVMjUR.js">
-    <link rel="stylesheet" crossorigin href="./assets/media-BW36Y6F2.css">
-    <link rel="stylesheet" crossorigin href="./assets/notFound-DYuGCKPN.css">
+    <script type="module" crossorigin src="./assets/notFound-D1m4EHWv.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/media-CIGtuM_4.js">
+    <link rel="stylesheet" crossorigin href="./assets/media-DAvytIT9.css">
+    <link rel="stylesheet" crossorigin href="./assets/notFound-DB6GiEpI.css">
   </head>
   <body class="not-found">
     <header class="home-sections">
@@ -30,7 +31,7 @@
         <div class="error-code">4<em>0</em>4</div>
       </div>
       <div class="grid error-message">
-        <h1>Страница<br /><em>не найдена</em></h1>
+        <h1>Страница<br />не <em>най</em>дена</h1>
         <div>
           <p>Возможно, страница переехала или&nbsp;в&nbsp;ссылке есть ошибка.</p>
           <a id="back" class="arrow-link highlight" href="./index.html">Вернуться назад</a>

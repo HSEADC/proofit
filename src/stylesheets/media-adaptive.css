@@ -61,8 +61,8 @@
   }
 
   .newsletter {
-    background-image: url('../images/newsletter.svg#tablet');
-    background-size: 34% auto;
+    background-image: url('../images/newsletter-tablet.svg');
+    background-size: 34% 100%;
   }
 
   .newsletter h2 {
@@ -430,7 +430,6 @@
   }
 
   .filters > :is(button, a) {
-    font-size: 15rem;
     padding: 10rem 8rem;
   }
 

@@ -67,7 +67,7 @@
   font-size: 26rem;
   margin-bottom: 22rem;
 }
-.comparison__group em { white-space: nowrap; }
+.comparison__group h3 span { white-space: nowrap; }
 .comparison dl {
   display: grid;
   grid-template-columns: 20% minmax(0, 1fr);

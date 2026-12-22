@@ -8,7 +8,8 @@
     <script>
       if (location.protocol !== 'file:' && location.pathname !== '/404.html') {
         const base = document.createElement('base')
-        base.href = location.pathname.startsWith('/does-it-work/') ? '/does-it-work/' : '/'
+        const project = location.pathname.match(/^\/[^/]+\//)
+        base.href = location.hostname.endsWith('.github.io') && project ? project[0] : '/'
         document.head.append(base)
       }
     </script>
@@ -26,7 +27,7 @@
         <div class="error-code">4<em>0</em>4</div>
       </div>
       <div class="grid error-message">
-        <h1>Страница<br /><em>не найдена</em></h1>
+        <h1>Страница<br />не <em>най</em>дена</h1>
         <div>
           <p>Возможно, страница переехала или&nbsp;в&nbsp;ссылке есть ошибка.</p>
           <a id="back" class="arrow-link highlight" href="./index.html">Вернуться назад</a>

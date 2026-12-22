@@ -145,6 +145,16 @@ svg {
   display: none;
 }
 
+.site-menu,
+.footer nav,
+.arrow-link,
+.catalog__more,
+.catalog__search a {
+  font-family: var(--heading);
+  font-weight: 500;
+  -webkit-font-smoothing: auto;
+}
+
 .site-menu {
   display: flex;
   gap: 36rem;
@@ -572,7 +582,10 @@ body:not(.index) .site-menu {
   flex-direction: column;
   align-items: start;
   gap: 16rem;
-  color: #888;
+  font: 500 16px/1.2 Arimo, Arial, sans-serif;
+  letter-spacing: 0;
+  color: #b2b2b2;
+  -webkit-font-smoothing: auto;
 }
 
 .filters > :is(button, a) {
@@ -613,7 +626,7 @@ body:not(.index) .site-menu {
 .newsletter {
   margin-block: 80rem;
   padding-block: 36rem;
-  background: var(--yellow) url('../images/newsletter.svg') left center / 33% auto no-repeat;
+  background: var(--yellow) url('../images/newsletter.svg') left center / auto 100% no-repeat;
 }
 
 .newsletter__intro {

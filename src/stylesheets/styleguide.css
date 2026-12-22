@@ -60,7 +60,7 @@
   -webkit-box-decoration-break: clone;
   box-decoration-break: clone;
 }
-.motifs { margin-top: 32rem; }
+.motifs { margin-top: 32rem; container-type: inline-size; }
 .motifs div {
   display: grid;
   grid-template-columns: 19% 1fr;
@@ -70,6 +70,7 @@
   border-block-start: 1px solid var(--ash);
 }
 .motifs dt { font: 500 48rem/1 var(--heading); }
+.motifs .wordmark { font-size: min(44rem, 5cqw); }
 .motifs img { width: 52rem; }
 .motifs svg { width: 94rem; fill: currentColor; }
 .motifs path, .construction path, .graphics path, .errors path {
@@ -251,7 +252,6 @@
     background: white;
     box-shadow: 0 1px var(--grey);
     scrollbar-width: thin;
-    font-size: 16rem;
   }
   .guide-body section { scroll-margin-top: 80rem; }
   .guide .section { margin-top: 20rem; }
@@ -265,7 +265,7 @@
   .post.dark { background-image: url('../images/hero-charge.svg#mobile'); }
   .guide { --space: 16rem; --title: 500 22rem/1.15 var(--heading); }
   .guide .hero h1 { font-size: 13vw; }
-  .guide .contents { font-size: 15rem; padding-block: 8rem; gap: 4rem; }
+  .guide .contents { padding-block: 8rem; gap: 4rem; }
   .guide .section { margin-top: 0; row-gap: 28rem; }
   .guide-body { font-size: 16rem; line-height: 1.4; }
   .guide-body section + section { margin-top: 60rem; }

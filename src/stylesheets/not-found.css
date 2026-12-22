@@ -29,7 +29,8 @@
 .error-message .highlight {
   margin-top: 26rem;
   padding: 8rem 16rem;
-  font: 18rem/20rem 'Helvetica Neue', Arial, sans-serif;
+  font-size: 18rem;
+  line-height: 20rem;
 }
 
 @media (max-width: 1259px) {
