@@ -22,10 +22,6 @@
   color: #eee;
 }
 
-@media (min-width: 1260px) {
-  .definition .home-sections { border-bottom: 1px solid #666; }
-}
-
 .definition .brand { filter: invert(1); }
 body.definition:not(.menu-open) .site-menu { color: #ccc; }
 .definition .search input { color: var(--black); }

@@ -1,1 +1,0 @@
-import"./media-BrGqP8p0.js";import"./reading-BCKihIbM.js";const t=document.querySelector(".grid-toggle"),o=document.querySelector("#layouts");t.hidden=!1;t.addEventListener("click",()=>{const e=o.classList.toggle("with-grid");t.setAttribute("aria-pressed",e)});

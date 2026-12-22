@@ -212,6 +212,11 @@ body:not(.index) .site-menu {
   background: var(--hero-color) var(--hero-lines) left center / cover no-repeat;
 }
 
+/* Keep the SVG aligned with the content once the desktop grid stops growing. */
+@media (min-width: 1801px) {
+  .hero { background-size: 100% 100%; }
+}
+
 .hero h1 {
   margin-right: -3rem;
   font-size: 90rem;
