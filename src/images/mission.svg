@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 124" fill="none" stroke="#c4c4c4" id="tablet">
+  <style>
+    :target path { vector-effect: non-scaling-stroke; }
+  </style>
+  <g>
+    <path vector-effect="non-scaling-stroke" d="M198 162.5C147.2 62 41.6 19.7 -184.8 -.5"/>
+    <path vector-effect="non-scaling-stroke" d="M-9 62.1C89.6 116.5 200.65 92.05 399.1 -18.8"/>
+    <path class="dots" stroke-width="12" stroke-linecap="round" d="M136.31 87.26h0"/>
+  </g>
+</svg>

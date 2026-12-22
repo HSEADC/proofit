@@ -1,0 +1,43 @@
+<header class="home-sections">
+  <a class="brand" href="{{root}}index.html">
+    <img src="{{root}}images/proofit.svg" alt="Пруфит — главная" />
+  </a>
+
+  <button
+    class="menu-button"
+    type="button"
+    aria-label="Открыть меню"
+    aria-controls="site-menu"
+    aria-expanded="false"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+      <path class="menu-button__lines" d="M2 5h20M2 12h20M2 19h20" />
+      <path class="menu-button__close" d="m4 4 16 16M20 4 4 20" />
+    </svg>
+  </button>
+
+  <nav class="site-menu" id="site-menu" aria-label="Основная навигация">
+    <a href="{{root}}pages/cases.html">Кейсы</a>
+    <a href="{{root}}pages/podcasts.html">Подкасты</a>
+    <a href="{{root}}pages/dictionary.html">Словарь</a>
+    <a href="{{root}}pages/about.html">О нас</a>
+  </nav>
+
+  <form id="search" class="search" method="get" action="{{root}}pages/cases.html" role="search">
+    <input
+      id="query"
+      type="search"
+      name="q"
+      aria-label="Поиск по кейсам"
+      placeholder="Поиск по кейсам"
+      hidden
+    />
+    <button class="search-button" type="submit" aria-label="Поиск по кейсам"
+      aria-expanded="false" aria-controls="query">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <circle cx="10" cy="10" r="8" />
+        <path d="m16 16 6 6" />
+      </svg>
+    </button>
+  </form>
+</header>

@@ -1,0 +1,1 @@
+import"./media-CCEVMjUR.js";const r=document.querySelector("#back");document.referrer&&new URL(document.referrer).origin===location.origin&&history.length>1&&r.addEventListener("click",e=>{e.preventDefault(),history.back()});

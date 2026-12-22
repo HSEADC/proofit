@@ -51,7 +51,8 @@ if (header && menuButton && menu) {
     })
 
     measureHeader()
-    menu.querySelector('a')?.focus({ preventScroll: true })
+    const current = menu.querySelector('[aria-current]') || menu.querySelector('a')
+    current?.focus({ preventScroll: true })
   }
 
   menuButton.addEventListener('click', () => {

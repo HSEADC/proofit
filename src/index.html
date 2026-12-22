@@ -3,149 +3,97 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Скоро запуск</title>
-    <link rel="icon" href="./images/icon.png" type="image/png" />
+    <title>Пруфит — медиа о продукте и данных</title>
     <link rel="icon" href="./images/icon.ico" type="image/x-icon" />
+    <link rel="icon" href="./images/icon.png" type="image/png" />
   </head>
   <body class="index">
-    <header class="home-sections">
-      <a class="brand" href="./index.html">
-        <img class="logo-img" src="./images/logo.svg" alt="логотип" />
-        <span class="brand__name">Пруфит</span>
-      </a>
-
-      <button
-        class="menu-button"
-        type="button"
-        aria-label="Открыть меню"
-        aria-controls="site-menu"
-        aria-expanded="false"
-      >
-        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
-          <g
-            class="menu-button__lines"
-            stroke="currentColor"
-            stroke-width="1.5"
-            stroke-linecap="round"
-          >
-            <path d="M2 4h20M2 12h20M2 20h20" />
-          </g>
-          <g
-            class="menu-button__close"
-            stroke="currentColor"
-            stroke-width="1.5"
-            stroke-linecap="round"
-          >
-            <path d="m5 5 14 14M19 5 5 19" />
-          </g>
-        </svg>
-      </button>
-
-      <nav id="site-menu" class="site-menu" aria-label="Основная навигация">
-        <ul>
-          <li class="menu-home">
-            <a href="./index.html" aria-current="page">Главная</a>
-          </li>
-          <li><a href="./pages/about.html">О нас</a></li>
-          <li>
-            <a href="./pages/cases/conversion__paradox.html">Кейс</a>
-          </li>
-        </ul>
-      </nav>
-    </header>
+    <template data-include="header"></template>
 
     <main>
-      <section id="form" class="contact" aria-labelledby="contact-title">
-        <div class="columns" aria-hidden="true"></div>
+      <section class="hero">
+        <h1><span class="hero__line">Пру<em>фит</em> — медиа</span><br />о продукте <span class="hero__end">и&nbsp;дан<em>ных</em></span></h1>
+      </section>
 
-        <h1 id="contact-title" class="contact__title">
-          Пруфит — медиа с&nbsp;кейсами
-          <span>команд продуктовых аналитиков</span>
-        </h1>
-
-        <p class="contact__intro">
-          Подпишитесь, чтобы не&nbsp;пропустить запуск,
-          <span>
-            новые статьи, подкасты и разборы кейсов продуктовых аналитиков
-          </span>
-        </p>
-
-        <form
-          id="my-form"
-          class="contact-form"
-          action="https://formspree.io/f/xljglvnd"
-          method="POST"
-        >
-          <div class="contact-form__field">
-            <label class="visually-hidden" for="email">
-              Электронная почта
-            </label>
-
-            <input
-              type="email"
-              id="email"
-              name="email"
-              placeholder="your_email@yandex.ru"
-              autocomplete="email"
-              aria-describedby="email-error"
-              data-fs-field
-              required
-            />
-          </div>
-
-          <button type="submit" class="contact-form__submit" data-fs-submit-btn>
-            Подписаться
-          </button>
-
-          <div class="contact-form__status">
-            <span id="email-error" data-fs-error="email" role="alert">
-              Проверьте адрес электронной почты.
-            </span>
-
-            <div data-fs-success role="status">
-              Спасибо! Заявка на подписку отправлена.
-            </div>
-
-            <div data-fs-error role="alert">
-              Не удалось отправить заявку. Попробуйте ещё раз.
-            </div>
-          </div>
-        </form>
-
-        <div class="socials" aria-label="Социальные сети">
-          <a
-            class="socials__link"
-            href="https://t.me/proofit_media"
-            aria-label="Telegram"
-          >
-            <img src="./images/telegram.svg" alt="иконка телеграма" />
-          </a>
-
-          <a
-            class="socials__link"
-            href="https://vk.ru/proofit_media"
-            aria-label="ВКонтакте"
-          >
-            <img src="./images/vk.svg" alt="иконка вк" />
+      <section class="section grid">
+        <div class="section__intro">
+          <h2>О <em>медиа</em></h2>
+          <a class="arrow-link" href="./pages/about.html">
+            <span class="highlight">Подробнее о нас</span>
           </a>
         </div>
+
+        <div class="intro">
+          <h3>Как данные меняют продукты?</h3>
+          <p>
+            В&nbsp;кейсах аналитики рассказывают, как выбирали метрики,
+            проверяли гипотезы и&nbsp;меняли продукт. Команда «Сравни»,
+            например, связала данные о&nbsp;привлечении клиентов с&nbsp;выручкой.
+          </p>
+          <p>
+            В&nbsp;подкастах обсуждаем с&nbsp;экспертами, что делать,
+            если выводы аналитика не&nbsp;устраивают бизнес.
+            В&nbsp;словаре простыми словами объясняем термины на&nbsp;примерах реальных кейсов.
+          </p>
+        </div>
       </section>
+
+      <section class="section grid" aria-labelledby="cases-title">
+        <div class="section__intro">
+          <h2 id="cases-title"><em>Кейсы</em> компаний</h2>
+          <a class="arrow-link" href="./pages/cases.html">
+            <span class="highlight">Все кейсы</span>
+          </a>
+        </div>
+
+        <div class="slider slider--cases">
+          <div class="slider__track">
+            <template data-include="finance"></template>
+            <template data-include="charge"></template>
+            <template data-include="sravni"></template>
+            <template data-include="lamoda"></template>
+            <template data-include="skyeng"></template>
+            <template data-include="utkonos"></template>
+          </div>
+          <template data-include="controls"></template>
+        </div>
+      </section>
+
+      <section class="section grid" aria-labelledby="podcasts-title">
+        <div class="section__intro">
+          <h2 id="podcasts-title">Под<em>касты</em> с <em>экспертами</em></h2>
+          <a class="arrow-link" href="./pages/podcasts.html">
+            <span class="highlight">Все подкасты</span>
+          </a>
+        </div>
+
+        <div class="slider slider--podcasts">
+          <div class="slider__track">
+            <template data-include="podcasts"></template>
+          </div>
+          <template data-include="controls"></template>
+        </div>
+      </section>
+
+      <section class="section grid" aria-labelledby="terms-title">
+        <div class="section__intro">
+          <h2 id="terms-title">Сло<em>варь</em> термин<em>ов</em></h2>
+          <a class="arrow-link" href="./pages/dictionary.html">
+            <span class="highlight">Все термины</span>
+          </a>
+        </div>
+
+        <div class="slider slider--terms">
+          <div class="slider__track">
+            <template data-include="terms"></template>
+          </div>
+          <template data-include="controls"></template>
+        </div>
+      </section>
+
+      <template data-include="newsletter"></template>
     </main>
-    <footer>
-      <a href="./pages/styleguide.html">Стайлгайд</a>
-    </footer>
-    <script>
-      window.formspree =
-        window.formspree ||
-        function () {
-          ;(formspree.q = formspree.q || []).push(arguments)
-        }
-      formspree('initForm', {
-        formElement: '#my-form',
-        formId: 'xljglvnd',
-        useDefaultStyles: false
-      })
-    </script>
-    <script src="https://unpkg.com/@formspree/ajax@1" defer></script>
+
+    <template data-include="footer"></template>
   </body>
 </html>

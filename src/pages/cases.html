@@ -3,25 +3,58 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title></title>
-    <link rel="icon" href="./images/icon.png" type="image/png" />
-    <link rel="icon" href="./images/icon.ico" type="image/x-icon" />
+    <title>Продуктовые кейсы — Пруфит</title>
+    <link rel="icon" href="../images/icon.ico" type="image/x-icon" />
+    <link rel="icon" href="../images/icon.png" type="image/png" />
   </head>
-  <body>
-    <h1>Кейсы</h1>
+  <body class="cases">
+    <template data-include="header"></template>
 
-    <h2>Разделы</h2>
-    <ul>
-      <li><a href="../index.html">Главная</a></li>
-      <li><a href="./about.html">О нас</a></li>
-      <li><a href="./cases.html">Кейсы</a></li>
-      <li><a href="./podcasts.html">Подкасты</a></li>
-      <li><a href="./dictionary.html">Словарь</a></li>
-    </ul>
+    <main>
+      <section class="hero">
+        <h1><em>Продукт</em>овые ке<em>йсы</em></h1>
+      </section>
 
-    <ul>
-      <li><a href="./cases/conversion__paradox.html">Conversion Paradox</a></li>
-      <li><a href="./cases/vanishing__users.html">Vanishing Users</a></li>
-    </ul>
+      <section class="section grid" aria-label="Каталог кейсов">
+        <div class="filters" role="group" aria-label="Темы">
+          <button type="button" data-filter="all" aria-pressed="true">Все</button>
+          <button type="button" data-filter="activation" aria-pressed="false">Активация</button>
+          <button type="button" data-filter="retention" aria-pressed="false">Удержание</button>
+          <button type="button" data-filter="monetization" aria-pressed="false">Монетизация</button>
+          <button type="button" data-filter="tests" aria-pressed="false">A/B-тесты</button>
+          <button type="button" data-filter="metrics" aria-pressed="false">Метрики</button>
+        </div>
+
+        <div class="catalog">
+          <p class="catalog__search" hidden>
+            <span></span>
+            <a class="highlight" href="./cases.html">Сбросить поиск</a>
+          </p>
+
+          <div class="catalog__list">
+            <template data-include="charge"></template>
+            <template data-include="finance"></template>
+            <template data-include="sravni"></template>
+            <template data-include="lamoda"></template>
+            <template data-include="skyeng"></template>
+            <template data-include="utkonos"></template>
+          </div>
+
+          <p class="catalog__status" role="status"></p>
+          <button class="catalog__more highlight" type="button">Посмотреть ещё</button>
+          <p class="catalog__hint">
+            Не поняли какое-то слово?<br />
+            Посмотреть в
+            <a class="arrow-link" href="./dictionary.html">
+              <span class="highlight"><em>словаре</em> терминов</span>
+            </a>
+          </p>
+        </div>
+      </section>
+
+      <template data-include="newsletter"></template>
+    </main>
+
+    <template data-include="footer"></template>
   </body>
 </html>

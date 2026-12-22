@@ -4,12 +4,263 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Стайлгайд — Пруфит</title>
-    <link rel="stylesheet" href="../stylesheets/styleguide.css" />
-    <script type="module" src="../javascripts/styleguide.js"></script>
+    <link rel="icon" href="../images/icon.ico" type="image/x-icon" />
+    <link rel="icon" href="../images/icon.png" type="image/png" />
   </head>
-  <body>
+  <body class="guide">
+    <header class="home-sections">
+      <a class="brand" href="../index.html"><img src="../images/proofit.svg" alt="Пруфит — главная" /></a>
+      <a class="arrow-link" href="../index.html">На сайт</a>
+    </header>
     <main>
-      <h1>Стайлгайд</h1>
+      <div class="hero"><h1>С<em>тайл</em>гайд</h1></div>
+      <div class="section grid">
+        <nav class="filters contents" aria-label="Разделы стайлгайда">
+          <a href="#brand" aria-current="location">О бренде</a>
+          <a href="#logo">Логотип</a>
+          <a href="#colors">Цвета</a>
+          <a href="#type">Шрифты</a>
+          <a href="#graphics">Графика</a>
+          <a href="#patterns">Паттерн</a>
+          <a href="#grid">Сетка</a>
+          <a href="#photo">Фото</a>
+          <a href="#applications">Носители</a>
+        </nav>
+
+        <div class="catalog guide-body">
+          <section id="brand">
+            <h2>О <em>брен</em>де</h2>
+            <dl class="brand-notes pair">
+              <div><dt>Суть</dt><dd>Профессиональный <mark>кругозор</mark> через опыт других команд.</dd></div>
+              <div><dt>Миссия</dt><dd>Делать опыт продуктовых команд <mark>доступным</mark> для профессионального развития и&nbsp;понимания индустрии.</dd></div>
+              <div><dt>Характер</dt><dd><mark>Любопытный</mark>, спокойный, ироничный, ответственный, прямой.</dd></div>
+              <div><dt>Как мы говорим</dt><dd>Мы задаём <mark>хорошие вопросы</mark>, замечаем противоречия, разбираем решения и иногда немного спорим. Нам интересно не только что произошло, но и почему в тот момент это казалось хорошей идеей. Обращаемся к читателю на «вы».</dd></div>
+            </dl>
+            <h3>Откуда взялся стиль</h3>
+            <p>В кейсе ID Finance люди чаще заполняли короткую анкету. А что стало с возвратом займов? С такого вопроса начинается разбор в «Пруфите». Наш стиль помогает заметить детали, от которых зависит вывод.</p>
+            <dl class="motifs">
+              <div><dt><img src="../images/guide/star.svg" alt="Звёздочка" /></dt><dd>Звёздочка отсылает к сноске. За красивой цифрой есть условия, которые стоит проверить.</dd></div>
+              <div><dt><em>фит</em></dt><dd>Курсив передаёт интонацию. Слово чуть меняет ритм там, где в разговоре мы сделали бы ударение.</dd></div>
+              <div><dt><svg viewBox="0 0 96 56" aria-label="Пересечение линий" role="img"><path d="M0 5Q30 5 48 28T96 51M0 51Q30 51 48 28T96 5"/><path class="dot" d="M48 28h0"/></svg></dt><dd>Линии показывают, как связаны разные данные. Точка отмечает место, где мы сопоставляем две метрики, например конверсию и возврат займов.</dd></div>
+              <div><dt><mark>3%</mark></dt><dd>Жёлтый маркер работает как пометка на полях. По нему легко найти ключевую цифру или мысль при повторном чтении.</dd></div>
+            </dl>
+          </section>
+
+          <section id="logo">
+            <h2><em>Лого</em>тип</h2>
+            <p>Звёздочка и надпись «пруфит» образуют единый логотип. Часть «фит» набрана курсивом.</p>
+            <div class="pair logos">
+              <figure><div class="tile yellow"><img src="../images/proofit.svg" alt="Чёрный логотип на жёлтом" /></div><figcaption>Основная версия</figcaption></figure>
+              <figure><div class="tile dark"><img src="../images/proofit-footer.svg" alt="Жёлтый логотип на чёрном" /></div><figcaption>Инверсная версия</figcaption></figure>
+            </div>
+            <div class="trio logos">
+              <figure><div class="tile paper"><img src="../images/proofit.svg" alt="" /></div><figcaption>На белом</figcaption></figure>
+              <figure><div class="tile grey"><img src="../images/proofit.svg" alt="" /></div><figcaption>На сером</figcaption></figure>
+              <figure><div class="tile yellow"><img class="star" src="../images/guide/star.svg" alt="Звёздочка" /></div><figcaption>Знак</figcaption></figure>
+            </div>
+            <h3>Построение и охранное поле</h3>
+            <p>За единицу x берём высоту звёздочки. Светлый квадрат под знаком показывает этот размер. Оставляем по одному x от крайних точек логотипа с каждой стороны.</p>
+            <figure class="construction grey">
+              <svg viewBox="0 0 168 84" role="img" aria-label="Направляющие по линии строчных букв и выносным элементам. Ширина свободного поля равна высоте звёздочки.">
+                <path d="M12.24 13.16H156.25V70.46H12.24Z" stroke-dasharray="2 2"/>
+                <path d="M6 29.9H162M6 34.54H162M6 48.5H162M6 53.72H162M28.98 7V77M45.72 7V77M55.07 7V77M69.03 7V77M139.51 7V77M109.79 7L98.22 77" class="guides"/>
+                <g fill="#fffe5d">
+                  <rect x="12.24" y="33.44" width="16.74" height="16.74"/>
+                  <rect x="139.51" y="33.44" width="16.74" height="16.74"/>
+                  <rect x="75.88" y="13.16" width="16.74" height="16.74"/>
+                  <rect x="75.88" y="53.72" width="16.74" height="16.74"/>
+                </g>
+                <rect x="28.98" y="31.57" width="16.74" height="16.74" fill="#ffffae"/>
+                <text x="20.61" y="43.2">x</text><text x="147.88" y="43.2">x</text>
+                <text x="84.25" y="23">x</text><text x="84.25" y="63.5">x</text>
+              </svg>
+              <img src="../images/proofit.svg" alt="" />
+            </figure>
+            <h3>Как нельзя</h3>
+            <div class="trio logos">
+              <figure><div class="tile grey wrong tilt"><img src="../images/proofit.svg" alt="" /></div><figcaption>Не наклонять</figcaption></figure>
+              <figure><div class="tile grey wrong stretch"><img src="../images/proofit.svg" alt="" /></div><figcaption>Не растягивать</figcaption></figure>
+              <figure><div class="tile grey wrong recolor"><img src="../images/proofit.svg" alt="" /></div><figcaption>Не менять цвет</figcaption></figure>
+            </div>
+          </section>
+
+          <section id="colors">
+            <h2><em>Цве</em>та</h2>
+            <p>Жёлтым отмечаем важные слова и заливаем обложки. На белом читаем длинные тексты. Оттенки серого отделяют иллюстрации и подписи от основного текста.</p>
+            <ul class="palette">
+              <li class="yellow">Офисный маркер<small>#FFFE5D<br />RGB 255, 254, 93</small></li>
+              <li class="dark">Чёрные чернила<small>#202020<br />RGB 32, 32, 32</small></li>
+              <li class="grey">Черновик<small>#E8E8E8<br />RGB 232, 232, 232</small></li>
+              <li class="paper">Чистый лист<small>#FFFFFF<br />RGB 255, 255, 255</small></li>
+              <li class="graphite">Грифель<small>#393939<br />RGB 57, 57, 57</small></li>
+              <li class="ash">Штрих<small>#C4C4C4<br />RGB 196, 196, 196</small></li>
+            </ul>
+            <h3>Текст и фон</h3>
+            <p>На светлых фонах пишем тёмным, на тёмных — белым или жёлтым. Серые линии паттерна оставляем в фоне. Для мелкого текста на белом они слишком светлые.</p>
+            <div class="pair combinations">
+              <div>
+                <h4>Можно</h4>
+                <figure><div class="yellow" aria-hidden="true">Аа</div><figcaption>Чёрный на жёлтом</figcaption></figure>
+                <figure><div class="dark" aria-hidden="true">Аа</div><figcaption>Жёлтый на чёрном</figcaption></figure>
+                <figure><div class="paper" aria-hidden="true">Аа</div><figcaption>Грифель на белом</figcaption></figure>
+                <figure><div class="grey" aria-hidden="true">Аа</div><figcaption>Чёрный на сером</figcaption></figure>
+                <figure><div class="graphite" aria-hidden="true">Аа</div><figcaption>Белый на грифеле</figcaption></figure>
+                <figure><div class="ash" aria-hidden="true">Аа</div><figcaption>Чёрный на светло-сером</figcaption></figure>
+              </div>
+              <div>
+                <h4>Нельзя</h4>
+                <figure><div class="yellow wrong" aria-hidden="true">Аа</div><figcaption>Белый на жёлтом</figcaption></figure>
+                <figure><div class="dark wrong" aria-hidden="true">Аа</div><figcaption>Грифель на чёрном</figcaption></figure>
+                <figure><div class="paper wrong" aria-hidden="true">Аа</div><figcaption>Жёлтый на белом</figcaption></figure>
+                <figure><div class="grey wrong" aria-hidden="true">Аа</div><figcaption>Белый на сером</figcaption></figure>
+                <figure><div class="graphite wrong" aria-hidden="true">Аа</div><figcaption>Чёрный на грифеле</figcaption></figure>
+                <figure><div class="ash wrong" aria-hidden="true">Аа</div><figcaption>Серый на светло-сером</figcaption></figure>
+              </div>
+            </div>
+          </section>
+
+          <section id="type">
+            <h2><em>Шри</em>фты</h2>
+            <p>Inter Tight задаёт ритм заголовков и крупных цифр. Для основного текста статей и подписей используем Arimo Regular.</p>
+            <div class="pair specimens">
+              <div class="sample dark"><span>Аа</span>Inter Tight<small>Medium, <em>Medium Italic</em></small></div>
+              <div class="alphabet grey">АБВГДЕЁЖЗИЙ<br />КЛМНОПРСТУФ<br />ХЦЧШЩЪЫЬЭЮЯ<p>абвгдеёжзий<br />клмнопрстуф<br />хцчшщъыьэюя</p>0123456789 %«»!?</div>
+              <div class="sample grey arimo"><span>Аа</span>Arimo<small>Regular</small></div>
+              <div class="alphabet paper arimo">АБВГДЕЁЖЗИЙКЛМН<br />ОПРСТУФХЦЧШЩЪЫЬЭЮЯ<p>абвгдеёжзийклмн<br />опрстуфхцчшщъыьэюя</p>0123456789 %«»!?</div>
+            </div>
+            <h3>Размеры текста</h3>
+            <table class="scale">
+              <thead><tr><th scope="col">Элемент</th><th>1440 px</th><th>393 px</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Заголовок раздела сайта</th><td>90 px</td><td>36 px</td></tr>
+                <tr><th scope="row">Заголовок кейса</th><td>51 px</td><td>26 px</td></tr>
+                <tr><th scope="row">Подзаголовок в статье</th><td>40 px</td><td>30 px</td></tr>
+                <tr><th scope="row">Вводный абзац</th><td>28 px</td><td>22 px</td></tr>
+                <tr><th scope="row">Основной текст</th><td>20 px</td><td>16 px</td></tr>
+                <tr><th scope="row">Тема и время чтения</th><td>14 px</td><td>14 px</td></tr>
+              </tbody>
+            </table>
+            <p>В основном тексте кейсов межстрочный интервал равен 137% на компьютере и 145% на телефоне.</p>
+            <h3>Курсив внутри слова</h3>
+            <p>Курсив повторяет наклон «фит» в логотипе. Даже без знака читатель узнаёт интонацию «Пруфита». В заголовке меняем наклон только у части слова. Двух акцентов на заголовок достаточно. Подпись под цитатой целиком набираем курсивом.</p>
+            <div class="type-poster yellow">Вот здесь<br />становится<br /><em>интере</em>сно.</div>
+            <div class="pair italics">
+              <figure><div class="tile grey"><span><em>Продукт</em>овые кейсы</span></div><figcaption>Выделяем часть слова</figcaption></figure>
+              <figure><div class="tile grey wrong"><em>Продуктовые кейсы</em></div><figcaption>Не наклоняем весь заголовок</figcaption></figure>
+            </div>
+          </section>
+
+          <section id="graphics">
+            <h2><em>Гра</em>фика</h2>
+            <p>Маркер выделяет мысль, стрелка подсказывает направление, а крупная цифра показывает масштаб изменения.</p>
+            <div class="pair graphics">
+              <figure><div class="tile paper"><span>Задаём <mark>хорошие</mark><br />вопросы.</span></div><figcaption>Маркер</figcaption></figure>
+              <figure><div class="tile grey"><svg viewBox="0 0 270 42" aria-hidden="true"><path d="M0 21H74M56 3L74 21L56 39M97 21H171M153 3L171 21L153 39M194 21H268M250 3L268 21L250 39"/></svg></div><figcaption>Стрелки</figcaption></figure>
+              <figure><div class="tile dark"><blockquote><span>«Наша задача — не просто подтвердить существование проблемы»</span><cite>Марти Каган</cite></blockquote></div><figcaption>Цитаты</figcaption></figure>
+              <figure><div class="tile yellow">до <strong>3%</strong></div><figcaption>Крупные цифры</figcaption></figure>
+              <figure><div class="tile grey"><img class="star" src="../images/guide/star.svg" alt="" /></div><figcaption>Звёздочка</figcaption></figure>
+            </div>
+          </section>
+
+          <section id="patterns">
+            <h2><em>Пат</em>терн</h2>
+            <p>Для каждой обложки меняем изгиб и направление линий. Базовый цвет линий — #C4C4C4. На телефонах толщина линии — 0,75 px, диаметр точки — 9 px. На планшетах и в десктопном макете — 1 и 12 px соответственно. <mark>Точку ставим строго на пересечении</mark> двух линий, по одной на каждое пересечение.</p>
+            <figure class="pattern-main"><div class="yellow"><picture>
+                <source media="(max-width: 767px)" srcset="../images/hero-sravni.svg#mobile" />
+                <source media="(max-width: 1259px)" srcset="../images/hero-sravni.svg#tablet" />
+                <img src="../images/hero-sravni.svg" alt="Четыре точки в местах пересечения кривых" />
+              </picture></div><figcaption>Кейс «Сравни»</figcaption></figure>
+            <div class="pair patterns">
+              <figure><div class="grey"><picture>
+                <source media="(max-width: 767px)" srcset="../images/hero-charge.svg#mobile" />
+                <source media="(max-width: 1259px)" srcset="../images/hero-charge.svg#tablet" />
+                <img src="../images/hero-charge.svg" alt="Линии с тремя пересечениями" />
+              </picture></div><figcaption>Кейс «Бери заряд!»</figcaption></figure>
+              <figure><div class="dark"><picture>
+                <source media="(max-width: 767px)" srcset="../images/hero-finance.svg#mobile" />
+                <source media="(max-width: 1259px)" srcset="../images/hero-finance.svg#tablet" />
+                <img src="../images/hero-finance.svg" alt="Асимметричные дуги с тремя точками" />
+              </picture></div><figcaption>Кейс ID Finance</figcaption></figure>
+            </div>
+            <h3>Как нельзя</h3>
+            <div class="trio errors">
+              <figure><div class="grey"><svg viewBox="0 0 260 200" aria-hidden="true"><path d="M0 18Q95 22 130 100T260 182M0 182Q95 178 130 100T260 18"/></svg></div><figcaption>Пересечение без точки</figcaption></figure>
+              <figure><div class="grey"><svg viewBox="0 0 260 200" aria-hidden="true"><path d="M0 18Q95 22 130 100T260 182"/><path class="dot" d="M130 100h0"/></svg></div><figcaption>Точка на одной линии</figcaption></figure>
+              <figure><div class="grey"><svg viewBox="0 0 260 200" aria-hidden="true"><path d="M0 18Q95 22 130 100T260 182M0 182Q95 178 130 100T260 18"/><path class="dot" d="M130 100h0"/></svg></div><figcaption>Цвет вне палитры</figcaption></figure>
+            </div>
+          </section>
+
+          <section id="grid">
+            <h2><em>Сет</em>ка</h2>
+            <p>На экране шириной 1440 px ставим три колонки по 402,67 px с промежутками 36 px и полями 80 px. На телефоне шириной 393 px оставляем одну колонку 353 px и поля по 20 px.</p>
+            <button type="button" class="grid-toggle" aria-controls="layouts" aria-pressed="true" hidden>Показать сетку</button>
+            <div id="layouts" class="with-grid">
+              <figure><div class="layout-preview"><img src="../images/guide/desktop.png" alt="Три колонки каталога кейсов" width="1440" height="1100" /></div><figcaption>Десктоп · 1440 px</figcaption></figure>
+              <figure><div class="layout-preview"><img src="../images/guide/mobile.png" alt="Одна колонка каталога кейсов" width="393" height="852" /></div><figcaption>Телефон · 393 px</figcaption></figure>
+            </div>
+          </section>
+
+          <section id="photo">
+            <h2><em>Фо</em>то</h2>
+            <p>Для сайта, статей и постов выбираем чёрно-белые фотографии. В цвете показываем макеты носителей, чтобы сохранить оттенки материалов и печати.</p>
+            <div class="pair photos">
+              <figure><img src="../images/guide/work.jpg" alt="Руки за клавиатурой ноутбука, чёрно-белый снимок" /><figcaption><strong>Можно</strong>Чёрно-белые снимки рабочего процесса, детали и крупные планы.</figcaption></figure>
+              <figure><div class="wrong"><img src="../images/guide/work.jpg" alt="Тот же кадр с тёплым оттенком" /></div><figcaption><strong>Нельзя</strong>Цветные и тонированные фотографии в статьях и постах.</figcaption></figure>
+            </div>
+            <div class="trio portraits">
+              <img src="../images/author-daria.png" alt="Дарья Морозова" />
+              <img src="../images/author-maria.png" alt="Мария Драч" />
+              <img src="../images/author-polina.png" alt="Полина Брусова" />
+            </div>
+            <p>Для портретов команды выбираем светлый ровный фон, мягкий свет и одинаковую крупность кадра.</p>
+          </section>
+
+          <section id="applications">
+            <h2><em>Носи</em>тели</h2>
+            <p>На бейдже маркер выделяет имя, на закладке — короткую фразу. На большой поверхности можно оставить только линии и знак.</p>
+            <div class="print-examples">
+              <img loading="lazy" src="../images/guide/badges.jpg" alt="Жёлтый и белый бейджи на лентах" width="1920" height="1080" />
+              <img loading="lazy" src="../images/guide/bookmarks.jpg" alt="Закладки для книг с фирменными стрелками и звёздочкой" width="1920" height="1080" />
+              <img loading="lazy" src="../images/guide/laptop.jpg" alt="Жёлтая наклейка с паттерном на крышке ноутбука" width="1920" height="1080" />
+            </div>
+            <h3>На экране</h3>
+            <p>На компьютере заголовок занимает две колонки. На телефоне обложку выпуска растягиваем на ширину колонки, а описание переносим под неё.</p>
+            <div class="screens grey">
+              <img src="../images/guide/home.png" alt="Главная страница на компьютере" width="1440" height="960" />
+              <img src="../images/guide/podcasts.png" alt="Мобильная версия страницы подкастов" width="393" height="852" />
+            </div>
+            <div class="pair social">
+              <figure>
+                <div class="post yellow">
+                  <img src="../images/proofit.svg" alt="Пруфит" />
+                  <p>Конверсия<br />выросла.<br />А <em>при</em>быль?</p>
+                  <span>Кейс ID Finance</span>
+                </div>
+                <figcaption>Карточка для соцсетей</figcaption>
+              </figure>
+              <figure>
+                <div class="post dark">
+                  <img src="../images/proofit-footer.svg" alt="Пруфит" />
+                  <p>Как <em>прове</em>рить<br />гипотезу?</p>
+                  <span>Подкаст</span>
+                </div>
+                <figcaption>Обложка подкаста</figcaption>
+              </figure>
+            </div>
+          </section>
+        </div>
+      </div>
     </main>
+    <footer class="footer">
+      <div class="grid">
+        <p>Стайлгайд медиа «Пруфит», 2026</p>
+        <nav aria-label="Социальные сети">
+          <h3>Соцсети</h3>
+          <a href="https://t.me/proofit_media">Telegram</a>
+          <a href="https://m.vk.ru/proofit_media">ВКонтакте</a>
+        </nav>
+      </div>
+      <a class="footer__logo" href="../index.html"><img src="../images/proofit-footer.svg" alt="Пруфит — главная" /></a>
+    </footer>
   </body>
 </html>

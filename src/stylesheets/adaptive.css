@@ -173,7 +173,6 @@
     display: block;
   }
 
-  /* заглушка */
   .index {
     height: auto;
     min-height: 100svh;
@@ -297,7 +296,6 @@
     display: flex;
   }
 
-  /* О нас */
   .about-hero {
     justify-content: flex-start;
     gap: var(--space-24);
@@ -395,7 +393,6 @@
     line-height: 1.4;
   }
 
-  /* Кейс */
   .case-hero {
     justify-content: flex-start;
     gap: var(--space-36);
@@ -511,7 +508,6 @@
     padding: var(--space-24);
     border-radius: 8rem;
     background-color: #0646ff;
-    background-image: url('../images/subscribe-mobile.png');
     background-size: cover;
     background-position: center;
   }

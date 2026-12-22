@@ -1,448 +1,159 @@
 <!doctype html>
-<html lang="ru" class="case-page">
+<html lang="ru">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Как «Сравни» связал аналитику и выручку — Пруфит</title>
-    <link rel="icon" href="./images/icon.png" type="image/png" />
-    <link rel="icon" href="./images/icon.ico" type="image/x-icon" />
+    <title>Как «Сравни» связал привлечение, конверсию и выручку — Пруфит</title>
+    <link rel="icon" href="../../images/icon.ico" type="image/x-icon" />
+    <link rel="icon" href="../../images/icon.png" type="image/png" />
   </head>
-
-  <body class="case">
-    <header class="home-sections">
-      <a class="brand" href="../../index.html">
-        <img class="logo-img" src="../../images/logo.svg" alt="" />
-        <span class="brand__name">Пруфит</span>
-      </a>
-
-      <button
-        class="menu-button"
-        type="button"
-        aria-label="Открыть меню"
-        aria-controls="site-menu"
-        aria-expanded="false"
-      >
-        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
-          <g
-            class="menu-button__lines"
-            stroke="currentColor"
-            stroke-width="1.5"
-            stroke-linecap="round"
-          >
-            <path d="M2 4h20M2 12h20M2 20h20" />
-          </g>
-          <g
-            class="menu-button__close"
-            stroke="currentColor"
-            stroke-width="1.5"
-            stroke-linecap="round"
-          >
-            <path d="m5 5 14 14M19 5 5 19" />
-          </g>
-        </svg>
-      </button>
-
-      <nav id="site-menu" class="site-menu" aria-label="Основная навигация">
-        <ul>
-          <li class="menu-home"><a href="../../index.html">Главная</a></li>
-          <li>
-            <a href="../about.html">О&nbsp;нас</a>
-          </li>
-          <li>
-            <a href="./conversion__paradox.html" aria-current="page"> Кейс </a>
-          </li>
-        </ul>
-      </nav>
-    </header>
-
+  <body class="case-page sravni">
+    <template data-include="header"></template>
     <main>
-      <section class="case-hero" aria-labelledby="case-title">
-        <div class="columns" aria-hidden="true">
-          <div class="columns__group columns__group--left"></div>
-          <div class="columns__group columns__group--right"></div>
-        </div>
-
-        <h1 id="case-title" class="case-hero__title">
-          Как «Сравни» объединил привлечение,<br />
-          конверсию и&nbsp;выручку в&nbsp;одной<br />
-          системе аналитики
-        </h1>
-
-        <div class="case-hero__summary">
-          <p class="case-hero__label">Описание</p>
-
-          <p class="case-hero__text">
-            Финансовый маркетплейс «Сравни» объединил данные из&nbsp;рекламных
-            систем, пользовательских событий и&nbsp;внутренних сервисов.
-            Разбираем, как компания выстроила сквозную аналитику для оценки
-            эффективности каналов, поведения пользователей и&nbsp;доходности
-            продуктов.
-          </p>
-        </div>
+      <section class="hero">
+        <h1>Как «<em>Сравни</em>» связал <br /><em>привлечение</em>, конверсию и&nbsp;выручку</h1>
       </section>
 
-      <div class="case-meta">
-        <dl class="case-facts">
-          <div class="case-facts__item">
-            <dt>Компания</dt>
-            <dd>Сравни</dd>
-          </div>
+      <div class="section grid">
+        <nav class="filters contents" aria-label="Содержание статьи">
+          <a href="#overview" aria-current="location">О кейсе</a>
+          <a href="#problem">Проблема</a>
+          <a href="#journey">Путь клиента</a>
+          <a href="#attribution">Атрибуция</a>
+          <a href="#revenue">Выручка</a>
+          <a href="#tools">Инструменты</a>
+          <a href="#result">Результат</a>
+          <a href="#related">Читайте также</a>
+        </nav>
 
-          <div class="case-facts__item">
-            <dt>Продукт</dt>
-            <dd>Финансовый маркетплейс</dd>
-          </div>
+        <article class="catalog prose story">
+          <section id="overview">
+            <p class="meta"><span>Метрики</span>7 мин</p>
+            <p class="lead">Клиент перешёл на «Сравни» из рекламы, рассчитал стоимость полиса, а купил его позже, открыв письмо. Какому каналу засчитать продажу и сколько она принесла маркетплейсу?</p>
+            <dl class="facts">
+              <div><dt>Компания</dt><dd>Сравни</dd></div>
+              <div><dt>Продукт</dt><dd>Финансовый маркетплейс</dd></div>
+              <div><dt>Задача</dt><dd>Сквозная аналитика</dd></div>
+              <div><dt>Методы анализа</dt><dd>Атрибуция, BI</dd></div>
+            </dl>
+          </section>
 
-          <div class="case-facts__item">
-            <dt>Задача</dt>
-            <dd>Сквозная аналитика</dd>
-          </div>
+          <section id="problem">
+            <h2>Почему данные пришлось <em>объединить</em></h2>
+            <p>На&nbsp;«Сравни» можно выбрать страховку, кредит или&nbsp;другой финансовый продукт. С&nbsp;ростом маркетплейса команда запускала новые рекламные кампании. Данных о&nbsp;поведении клиентов становилось всё больше.</p>
+            <p>Расходы на рекламу хранились в одной системе, действия на сайте — в другой. Сведения о&nbsp;том, выдал ли банк кредит, приходили от партнёра. Чтобы оценить доходность&nbsp;рекламы, аналитикам нужно было связать эти данные.</p>
+          </section>
 
-          <div class="case-facts__item">
-            <dt>Метрика</dt>
-            <dd>Атрибуция, BI</dd>
-          </div>
-        </dl>
+          <section id="journey">
+            <h2>От первого клика до <em>продления полиса</em></h2>
+            <p>Команда связала действия клиента от первого клика до повторной покупки. Посмотрим, какие данные собирали аналитики на каждом этапе оформления ОСАГО.</p>
+            <figure class="journey grey">
+              <figcaption>Путь клиента <span>ОСАГО</span></figcaption>
+              <svg viewBox="0 0 840 300" aria-hidden="true">
+                <path d="M0 228Q42 247 80 222C140 192 179 120 252 120S373 210 444 210C540 210 551 98 638 98S725 195 773 199Q800 200 840 170"/>
+                <circle cx="80" cy="222" r="8"/><circle cx="252" cy="120" r="8"/>
+                <circle cx="444" cy="210" r="8"/><circle cx="638" cy="98" r="8"/><circle cx="773" cy="199" r="8"/>
+              </svg>
+              <ol>
+                <li>Клик по рекламе</li><li>Выбор полиса</li><li>Расчёт цены</li>
+                <li><span class="highlight">Покупка</span></li><li>Продление</li>
+              </ol>
+            </figure>
+            <dl class="stages">
+              <dt>Привлечение</dt>
+              <dd>По показам, кликам и расходам аналитики оценивали кампании и сравнивали стоимость перехода из разных источников.</dd>
+              <dt>Взаимодействие</dt>
+              <dd>На сайте команда фиксировала, какие страницы открыл клиент, какие фильтры применил и как переходил между экранами.</dd>
+              <dt>Микроконверсия</dt>
+              <dd>Если человек рассчитал цену полиса, но не оформил ОСАГО, ему можно было напомнить о предложении.</dd>
+              <dt>Покупка</dt>
+              <dd>Если клиент оформлял полис, команда могла связать покупку с предыдущими действиями и выяснить, откуда он пришёл.</dd>
+              <dt>Удержание</dt>
+              <dd>Когда срок действия полиса подходил к концу, сервис мог предложить клиенту продлить страховку.</dd>
+            </dl>
+          </section>
+
+          <section id="attribution">
+            <h2>Как оценивали вклад <em>рекламных каналов</em></h2>
+            <p>Предположим, человек впервые попал на сайт из поисковой рекламы, затем вернулся из другого канала и купил полис по ссылке из письма. Чтобы решить, какому источнику засчитать покупку, «Сравни» разработал свой сервис <a class="highlight" href="../../404.html">атрибуции</a>.</p>
+            <div class="catalog__list">
+              <figure>
+                <div class="model yellow">
+                  <span>Модель атрибуции</span>
+                  <svg viewBox="0 0 402 258" aria-hidden="true">
+                    <path d="M0 171 Q24 163 53 144 C96 116 142 85 191 85 C245 85 288 124 342 124 Q371 124 402 110"/>
+                    <circle cx="53" cy="144" r="10"/><circle cx="191" cy="85" r="6"/><circle cx="342" cy="124" r="6"/>
+                  </svg>
+                  <span>Поиск</span><span>Другой канал</span><span>Письмо</span>
+                  <strong>First Touch</strong>
+                </div>
+                <figcaption>Покупку засчитывают первому источнику. В&nbsp;нашем примере это поисковая реклама.</figcaption>
+              </figure>
+              <figure>
+                <div class="model dark">
+                  <span>Модель атрибуции</span>
+                  <svg viewBox="0 0 402 258" aria-hidden="true">
+                    <path d="M0 171 Q24 163 53 144 C96 116 142 85 191 85 C245 85 288 124 342 124 Q371 124 402 110"/>
+                    <circle cx="53" cy="144" r="6"/><circle cx="191" cy="85" r="6"/><circle cx="342" cy="124" r="10" fill="var(--yellow)"/>
+                  </svg>
+                  <span>Поиск</span><span>Другой канал</span><span>Письмо</span>
+                  <strong>Last Click</strong>
+                </div>
+                <figcaption>Покупку засчитывают последнему каналу перед&nbsp;оплатой. В этом случае — рассылке.</figcaption>
+              </figure>
+            </div>
+            <p>Обе модели описывают одну покупку. Разница в том, как они распределяют выручку между&nbsp;каналами в отчёте. Чтобы выяснить, купил бы клиент полис без рекламы, одной атрибуции недостаточно.</p>
+          </section>
+
+          <section id="revenue">
+            <h2>Когда заявка приносит <em>выручку</em></h2>
+            <p>У «Сравни» разные договорённости с банками. Один партнёр платит за каждую заявку, другой — за&nbsp;одобренную, третий — только за выданный кредит. Поэтому по числу заявок нельзя определить, сколько заработал маркетплейс.</p>
+            <div class="catalog__list">
+              <div>
+                <h3>Фактическая выручка</h3>
+                <p>Сервис получал от банков статусы заявок через <a class="highlight" href="../../404.html">API</a>. По статусу заявки и условиям договора он рассчитывал доход «Сравни».</p>
+              </div>
+              <div>
+                <h3>Прогнозная выручка</h3>
+                <p>Пока банк рассматривал заявку, маркетологи ориентировались на прогноз. Так они могли оценивать кампании каждый день.</p>
+              </div>
+            </div>
+            <p>Сопоставив доход от каждого канала с расходами на привлечение клиентов, команда могла рассчитать окупаемость маркетинговых инвестиций (<a class="highlight" href="../../404.html">ROMI</a>).</p>
+          </section>
+
+          <section id="tools">
+            <h2>Какие инструменты <em>использовали аналитики</em></h2>
+            <p>В хранилище <a class="highlight" href="../../404.html">Snowflake</a> команда собрала данные сайта, приложения, <a class="highlight" href="../../404.html">CRM</a>, рекламных систем и внутренних сервисов. Для каждой задачи аналитики подобрали инструменты.</p>
+            <table>
+              <thead><tr><th>Инструменты</th><th>Задача</th></tr></thead>
+              <tbody>
+                <tr><td>AppMetrica, AppsFlyer и myTracker</td><td>Отследить источники трафика и действия пользователей в приложении.</td></tr>
+                <tr><td>Google Analytics 360 и Яндекс Метрика</td><td>Изучить поведение посетителей сайта.</td></tr>
+                <tr><td>Собственная платформа <a href="../dictionary/ab-test.html">A/B-тестов</a></td><td>Проверить продуктовые гипотезы.</td></tr>
+                <tr><td>Exponea</td><td>Управлять коммуникациями с клиентами и возвращать их в сервис.</td></tr>
+                <tr><td>Power BI</td><td>Собрать отчёты и дашборды.</td></tr>
+              </tbody>
+            </table>
+            <p>Аналитиков разделили на команды маркетинговой, продуктовой и BI-аналитики. За эксперименты и работу с данными отвечали отдельные команды.</p>
+          </section>
+
+          <section id="result">
+            <h2>Резуль<em>тат</em></h2>
+            <p class="summary">Теперь в одном отчёте можно было проследить весь путь <mark>от&nbsp;расходов на рекламу до выручки и повторных покупок.</mark></p>
+            <p>Маркетологи могли сравнивать каналы по окупаемости. Продуктовые аналитики видели, на каком этапе клиенты прерывали оформление. По оценке «Сравни», команды стали работать эффективнее, когда разделили зоны ответственности.</p>
+            <p class="catalog__hint">Не поняли какое-то слово?<br />Посмотреть в <a class="arrow-link" href="../dictionary.html"><span class="highlight"><em>словаре</em> терминов</span></a></p>
+          </section>
+        </article>
       </div>
 
-      <article class="case-body" aria-labelledby="case-title">
-        <section class="case-section">
-          <h2>Проблема разрозненных данных</h2>
-
-          <p>
-            «Сравни» — финансовый маркетплейс, который помогает пользователям
-            выбирать страховые, кредитные и&nbsp;другие финансовые продукты.
-            С&nbsp;ростом компании увеличилось количество продуктов,
-            маркетинговых каналов и&nbsp;пользовательских данных. Разрозненные
-            аналитические инструменты перестали обеспечивать бизнес необходимой
-            информацией.
-          </p>
-
-          <img
-            class="case-image"
-            src="../../images/case-data.png"
-            alt="Объединение данных о пользователе из нескольких источников"
-          />
-        </section>
-
-        <section class="case-section">
-          <h2>Как связали маркетинговые и&nbsp;продуктовые метрики</h2>
-
-          <p>
-            Команда разделила пользовательский путь на&nbsp;пять основных
-            этапов:
-          </p>
-
-          <p>
-            <strong>Привлечение.</strong>
-            Аналитики отслеживали показы, клики, стоимость переходов
-            и&nbsp;рекламные расходы. Это позволяло оценивать эффективность
-            отдельных кампаний и&nbsp;источников трафика.
-          </p>
-
-          <p>
-            <strong>Взаимодействие.</strong>
-            После перехода на&nbsp;сайт фиксировались действия пользователей:
-            просмотры страниц, применение фильтров и&nbsp;перемещения между
-            экранами. На&nbsp;основе событий можно было анализировать
-            пользовательские сценарии и&nbsp;строить воронки.
-          </p>
-
-          <p>
-            <strong class="case-term">Конверсия.</strong>
-            Команда отслеживала микроконверсии. Например, пользователь мог
-            рассчитать стоимость полиса ОСАГО, но&nbsp;не&nbsp;завершить
-            оформление. Такое действие позволяло выделить аудиторию для
-            последующих коммуникаций.
-          </p>
-
-          <p>
-            <strong class="case-term">Удержание.</strong>
-            Данные о&nbsp;предыдущих покупках использовались для возвращения
-            клиентов. Например, перед окончанием срока действия полиса ОСАГО
-            сервис мог предложить его продление.
-          </p>
-
-          <div class="case-grid">
-            <img
-              class="case-image"
-              src="../../images/case-journey.png"
-              alt="Этапы пользовательского пути от привлечения до покупки"
-            />
-
-            <img
-              class="case-image"
-              src="../../images/case-sources.png"
-              alt="Передача данных из разных источников в единое хранилище"
-            />
-          </div>
-
-          <p>
-            В&nbsp;результате аналитики получили возможность рассматривать
-            действия пользователя как связанные этапы одного процесса,
-            а&nbsp;не&nbsp;как независимые события.
-          </p>
-        </section>
-
-        <section class="case-section">
-          <h2>Как определяли эффективность каналов</h2>
-
-          <p>
-            Одна из&nbsp;задач заключалась в&nbsp;правильном распределении
-            конверсий между рекламными источниками. Пользователь мог впервые
-            перейти на&nbsp;сайт через поисковую рекламу, позднее вернуться
-            из&nbsp;другого канала и&nbsp;завершить покупку после
-            email-рассылки. Чтобы определить вклад рекламных каналов, «Сравни»
-            разработал собственный сервис атрибуции. На&nbsp;момент публикации
-            компания использовала две модели:
-          </p>
-
-          <div class="case-grid">
-            <p>
-              <strong>First Touch.</strong>
-              Конверсия приписывается первому источнику привлечения
-              пользователя.
-            </p>
-
-            <p>
-              <strong>Last Click.</strong>
-              Конверсия приписывается последнему рекламному взаимодействию перед
-              покупкой.
-            </p>
-          </div>
-
-          <p>
-            Использование разных моделей помогало оценивать эффективность
-            каналов с&nbsp;нескольких точек зрения. При этом
-            <span class="case-term">атрибуция</span>
-            распределяла ценность конверсий по&nbsp;определённым правилам,
-            но&nbsp;не&nbsp;доказывала причинное влияние рекламы
-            на&nbsp;покупки.
-          </p>
-        </section>
-
-        <section class="case-section">
-          <h2>Как конверсию связали с&nbsp;выручкой</h2>
-
-          <p>
-            «Сравни» сотрудничает с&nbsp;банками и&nbsp;другими финансовыми
-            организациями на&nbsp;разных условиях. Одни партнёры оплачивают
-            полученную заявку, другие — одобренную, третьи — только выданный
-            кредит.
-          </p>
-
-          <p>
-            Для расчёта доходности компания разработала собственный сервис,
-            который через <span class="case-term">API</span>
-            получал статусы заявок от&nbsp;партнёров и&nbsp;определял
-            фактическую выручку. Такие системы рассчитывали прогнозную выручку,
-            необходимую для ежедневной работы маркетинга.
-          </p>
-
-          <div class="case-grid">
-            <img
-              class="case-image"
-              src="../../images/case-api.png"
-              alt="Получение статусов заявок через API и расчёт дохода"
-            />
-
-            <img
-              class="case-image"
-              src="../../images/case-revenue.png"
-              alt="Сопоставление показателей и динамики выручки"
-            />
-          </div>
-
-          <p>
-            Эти данные позволяли сопоставлять доход с&nbsp;затратами
-            на&nbsp;привлечение и&nbsp;рассчитывать ROMI. Таким образом,
-            эффективность каналов можно было оценивать
-            по&nbsp;их&nbsp;финансовому результату.
-          </p>
-        </section>
-
-        <section class="case-section">
-          <h2>Какие инструменты использовали аналитики</h2>
-
-          <p>
-            Чтобы объединить информацию из&nbsp;разных источников, компания
-            внедрила единое хранилище данных Snowflake. В&nbsp;него поступали
-            данные рекламных систем, пользовательских событий,
-            <span class="case-term">CRM</span> и&nbsp;внутренних сервисов. Для
-            каждого направления использовались специализированные инструменты.
-            На&nbsp;момент публикации архитектура включала:
-          </p>
-
-          <div class="case-grid">
-            <p>
-              <strong>AppMetrica, AppsFlyer и&nbsp;myTracker.</strong>
-              Аналитика мобильного приложения и&nbsp;источники трафика.
-            </p>
-
-            <p>
-              <strong>Google Analytics 360 и&nbsp;Яндекс Метрика.</strong>
-              Анализ поведения пользователей на&nbsp;сайте.
-            </p>
-
-            <p>
-              <strong>Собственная платформа A/B-тестирования.</strong>
-              Проверка продуктовых гипотез.
-            </p>
-
-            <p>
-              <strong>Exponea.</strong>
-              Управление CRM-коммуникациями и&nbsp;удержанием.
-            </p>
-
-            <p>
-              <strong>Power BI.</strong>
-              Создание отчётов и&nbsp;дашбордов.
-            </p>
-          </div>
-
-          <p>
-            Компания также разделила аналитиков на&nbsp;команды маркетинговой,
-            продуктовой и&nbsp;BI-аналитики, отдельно выделив направление
-            экспериментов и&nbsp;команду работы с&nbsp;данными. Это позволило
-            распределить ответственность за&nbsp;сбор, обработку и&nbsp;анализ
-            информации между специалистами.
-          </p>
-        </section>
-
-        <section class="case-result">
-          <h2>Результат</h2>
-
-          <p>
-            «Сравни» выстроил систему, объединяющую маркетинговые расходы,
-            пользовательское поведение, конверсии, выручку и&nbsp;повторные
-            обращения. По&nbsp;оценке компании, одним из&nbsp;основных
-            результатов стало повышение эффективности работы аналитических
-            команд благодаря распределению зон ответственности. Общая
-            инфраструктура обеспечила возможность строить отчёты на&nbsp;основе
-            данных из&nbsp;разных систем и&nbsp;использовать их&nbsp;для
-            продуктовых и&nbsp;маркетинговых решений.
-          </p>
-        </section>
-      </article>
-
-      <section class="subscribe" aria-labelledby="subscribe-title">
-        <h2 id="subscribe-title" class="subscribe__title">
-          <span class="subscribe__desktop"
-            >Узнайте первыми о&nbsp;запуске!</span
-          >
-          <span class="subscribe__mobile"
-            >Узнавайте первыми<br />о&nbsp;новых статьях</span
-          >
-        </h2>
-
-        <p class="subscribe__text">
-          <span class="subscribe__desktop"
-            >Подпишитесь, чтобы не&nbsp;пропустить запуск, новые статьи
-            и&nbsp;подкасты о&nbsp;кейсах продуктовых аналитиков.</span
-          >
-          <span class="subscribe__mobile"
-            >Расскажем о&nbsp;запуске, новых кейсах и&nbsp;полезных
-            материалах.</span
-          >
-        </p>
-
-        <form
-          id="case-form"
-          class="subscribe__form"
-          action="https://formspree.io/f/xljglvnd"
-          method="POST"
-        >
-          <div class="subscribe__field">
-            <label class="visually-hidden" for="case-email">
-              Электронная почта
-            </label>
-
-            <input
-              class="subscribe__input"
-              type="email"
-              id="case-email"
-              name="email"
-              placeholder="Ваш email"
-              autocomplete="email"
-              aria-describedby="case-email-error"
-              data-fs-field
-              required
-            />
-          </div>
-
-          <button class="subscribe__button" type="submit" data-fs-submit-btn>
-            Подписаться
-          </button>
-
-          <div class="subscribe__status">
-            <span id="case-email-error" data-fs-error="email" role="alert">
-              Проверьте адрес электронной почты.
-            </span>
-
-            <div data-fs-success role="status">
-              Спасибо! Заявка на&nbsp;подписку отправлена.
-            </div>
-
-            <div data-fs-error role="alert">
-              Не&nbsp;удалось отправить заявку. Попробуйте ещё&nbsp;раз.
-            </div>
-          </div>
-        </form>
+      <section id="related" class="section grid">
+        <div class="section__intro"><h2>Читайте <em>также</em></h2></div>
+        <template data-include="charge"></template>
+        <template data-include="finance"></template>
+        <template data-include="lamoda"></template>
       </section>
+      <template data-include="newsletter"></template>
     </main>
-
-    <footer class="site-footer">
-      <div class="site-footer__intro">
-        <h2 class="site-footer__title">
-          Следите за&nbsp;развитием индустрии через реальные кейсы с&nbsp;нами!
-        </h2>
-
-        <a class="brand" href="../../index.html">
-          <img class="logo-img" src="../../images/logo.svg" alt="" />
-          <span class="brand__name">Пруфит</span>
-        </a>
-      </div>
-
-      <div class="site-footer__links">
-        <nav class="footer-nav" aria-label="Навигация в подвале">
-          <p class="footer-nav__title">Навигация</p>
-
-          <ul class="footer-nav__list">
-            <li><a href="../../index.html">Главная</a></li>
-            <li><a href="../about.html">О&nbsp;нас</a></li>
-            <li>
-              <a href="./conversion__paradox.html" aria-current="page">
-                Кейс
-              </a>
-            </li>
-          </ul>
-        </nav>
-
-        <nav class="footer-nav" aria-label="Социальные сети">
-          <p class="footer-nav__title">Общение</p>
-
-          <ul class="footer-nav__list">
-            <li><a href="https://t.me/proofit_media">Telegram</a></li>
-            <li><a href="https://vk.ru/proofit_media">ВКонтакте</a></li>
-          </ul>
-        </nav>
-      </div>
-    </footer>
-
-    <script>
-      window.formspree =
-        window.formspree ||
-        function () {
-          ;(formspree.q = formspree.q || []).push(arguments)
-        }
-
-      formspree('initForm', {
-        formElement: '#case-form',
-        formId: 'xljglvnd',
-        useDefaultStyles: false
-      })
-    </script>
-
-    <script src="https://unpkg.com/@formspree/ajax@1" defer></script>
+    <template data-include="footer"></template>
   </body>
 </html>

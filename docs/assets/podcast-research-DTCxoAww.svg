@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 402 153" fill="none" stroke="#c4c4c4" id="mobile">
+  <style>
+    :target path { vector-effect: non-scaling-stroke; }
+    #mobile:target { stroke-width: .75; }
+    #mobile:target .dots { stroke-width: 9; }
+  </style>
+  <g id="tablet">
+    <path d="M98 -1C151 -6 241 63 270 154"/>
+    <path d="M414 117C395 69 175 -21 -2 62"/>
+    <path d="M367 154C346 104 190 51 161 154"/>
+    <path class="dots" stroke-width="12" stroke-linecap="round" d="M177.92 28.60h0 M241.32 95.06h0"/>
+  </g>
+</svg>

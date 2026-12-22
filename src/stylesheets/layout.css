@@ -462,7 +462,6 @@ h3 {
   border-radius: 8rem;
   background-color: #0145fc;
   color: #fff;
-  background-image: url('../images/subscribe-bg.png');
   background-repeat: no-repeat;
   background-position: center;
   background-size: cover;
@@ -562,8 +561,6 @@ h3 {
 .subscribe [data-fs-success]:not([data-fs-active]) {
   display: none;
 }
-
-/* подвал */
 
 .site-footer {
   display: grid;
@@ -684,8 +681,6 @@ h3 {
   width: calc(6 * var(--index-unit));
   height: calc(6 * var(--index-unit));
 }
-
-/* кейс */
 
 .case {
   color: #333;

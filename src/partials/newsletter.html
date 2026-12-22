@@ -1,0 +1,35 @@
+<section id="form" class="newsletter grid" aria-labelledby="newsletter-title">
+  <div class="newsletter__intro">
+    <h2 id="newsletter-title">
+      Узнавайте <em>первыми</em> о&nbsp;новых кейсах и&nbsp;подкастах!
+    </h2>
+    <p>
+      Подпишитесь, чтобы не&nbsp;пропустить запуск, новые статьи и&nbsp;подкасты
+      о&nbsp;кейсах продуктовых аналитиков.
+    </p>
+  </div>
+
+  <form class="newsletter__form" action="https://formspree.io/f/xljglvnd" method="POST">
+    <input
+      name="name"
+      type="text"
+      aria-label="Имя"
+      placeholder="Имя"
+      autocomplete="given-name"
+      data-fs-field
+    />
+    <input
+      name="email"
+      type="email"
+      aria-label="Электронная почта"
+      placeholder="your_email@yandex.ru"
+      autocomplete="email"
+      required
+      data-fs-field
+    />
+    <button type="submit" data-fs-submit-btn>Подписаться</button>
+    <p data-fs-error="email" role="alert">Проверьте адрес электронной почты.</p>
+    <p data-fs-error role="alert">Не удалось отправить заявку. Попробуйте ещё раз.</p>
+    <p data-fs-success role="status">Спасибо! Заявка на подписку отправлена.</p>
+  </form>
+</section>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 350" fill="none" stroke="#c4c4c4" stroke-width="1">
+  <path vector-effect="non-scaling-stroke" d="M-2 80Q152 73 253 153Q302 192 328 243Q352 291 358 352"/>
+  <path vector-effect="non-scaling-stroke" d="M232 -2Q266 76 253 153Q241 222 208 257Q148 320 60 352"/>
+  <path vector-effect="non-scaling-stroke" d="M-2 246Q111 268 208 257Q275 250 328 243Q694 195 1026 84"/>
+  <path vector-effect="non-scaling-stroke" stroke-width="12" stroke-linecap="round" d="M253 153h0 M328 243h0 M208 257h0"/>
+</svg>

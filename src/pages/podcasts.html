@@ -3,25 +3,42 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title></title>
-    <link rel="icon" href="./images/icon.png" type="image/png" />
-    <link rel="icon" href="./images/icon.ico" type="image/x-icon" />
+    <title>Аналитика вслух — Подкасты Пруфит</title>
+    <link rel="icon" href="../images/icon.ico" type="image/x-icon" />
+    <link rel="icon" href="../images/icon.png" type="image/png" />
   </head>
-  <body>
-    <h1>Подкасты</h1>
+  <body class="podcasts">
+    <template data-include="header"></template>
 
-    <h2>Разделы</h2>
-    <ul>
-      <li><a href="../index.html">Главная</a></li>
-      <li><a href="./about.html">О нас</a></li>
-      <li><a href="./cases.html">Кейсы</a></li>
-      <li><a href="./podcasts.html">Подкасты</a></li>
-      <li><a href="./dictionary.html">Словарь</a></li>
-    </ul>
+    <main>
+      <section class="hero">
+        <h1><em>Ана</em>лит<em>ик</em>а вс<em>лух</em></h1>
+      </section>
 
-    <ul>
-      <li><a href="./podcasts/podcast__1.html">Подкаст 1</a></li>
-      <li><a href="./podcasts/podcast__2.html">Подкаст 2</a></li>
-    </ul>
+      <section class="section grid" aria-label="Выпуски подкаста">
+        <div class="filters" role="group" aria-label="Отрасль">
+          <button type="button" data-filter="all" aria-pressed="true">Все</button>
+          <button type="button" data-filter="commerce" aria-pressed="false">E-commerce</button>
+          <button type="button" data-filter="marketplace" aria-pressed="false">Маркетплейсы</button>
+          <button type="button" data-filter="fintech" aria-pressed="false">Финтех</button>
+        </div>
+
+        <div class="catalog">
+          <div class="episodes">
+            <template data-include="podcasts"></template>
+          </div>
+          <p class="catalog__hint">
+            Хотите обсудить свой кейс в эфире?<br />
+            <a class="arrow-link" href="https://t.me/proofit_media">
+              <span class="highlight">Стать гостем <em>подкаста</em></span>
+            </a>
+          </p>
+        </div>
+      </section>
+
+      <template data-include="newsletter"></template>
+    </main>
+
+    <template data-include="footer"></template>
   </body>
 </html>
